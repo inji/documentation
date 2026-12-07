@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # Standards and Compliances Details
 
 #### W3C Verifiable Credentials Data Model
